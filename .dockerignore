@@ -1,0 +1,7 @@
+data/resenas.db
+data/resenas_backup.json
+/.git
+/vendor
+.env
+node_modules
+*.log
