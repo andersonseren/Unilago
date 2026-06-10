@@ -1,0 +1,7 @@
+/data/
+/vendor/
+*.log
+*.cache
+*.tmp
+.DS_Store
+.env
